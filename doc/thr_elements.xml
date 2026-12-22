@@ -50,7 +50,7 @@ Boolean function of 2 variables.
 Sum of Products:[ 3 ]
 ]]></Example>
 
-The function <C>Display</C> outputs the stucture of the given threshold element <C>ThrEl</C> and
+The function <C>Display</C> outputs the structure of the given threshold element <C>ThrEl</C> and
 the Sum of Products or Product of Sums representation of the function realized by <C>ThrEl</C>.
 For threshold elements of <M>n \leq 4</M> variables it also prints the truth table of the realized Boolean function.
 
@@ -146,7 +146,7 @@ gap> te:=RandomThresholdElement(4,-10,10);
 
 Let <C>ThrEl1</C> and <C>ThrEl2</C> be two threshold elements of the same number of variables,
 which realize the following Boolean functions (see <Ref Func="ThresholdElement"/>) <M>f_1</M> and <M>f_2</M>,
-resprectively.
+respectively.
 By comparison of two threshold elements we mean the comparison of the truth vectors of <M>f_1</M> and <M>f_2</M>
 (see <Ref Func="OutputOfThresholdElement"/>).
 
@@ -196,7 +196,7 @@ b = \big(\;Y_1 \cdot G,\; \ldots, \; Y_n \cdot G, \; \textstyle \sum_{i=0}^{2^n-
 where <M>Y_k \cdot G</M> is the classical inner (scalar) product for each <M>k \in \{1,\ldots,n\}</M>. <P/>
 Vector <M>b</M> is called the <A>characteristic vector</A> of the Boolean function <M>f</M>  <Cite Key="Dertouzos65"/>.
 Comparing the characteristic vector of the function <M>f</M> with the lists of characteristic vectors of all STE-realizable functions
-we obtain the answer wheter <M>f</M> is realizable by STE or not. In <Package>Thelma</Package> package we have a database of all
+we obtain the answer whether <M>f</M> is realizable by STE or not. In the <Package>Thelma</Package> package we have a database of all
 such vectors for STE-realizable functions of <M>n \leq 6</M> variables obtained from <Cite Key="Dertouzos65"/>.
 
 For the Boolean function <C>Func</C> the function <C>CharacteristicVectorOfFunction</C> returns a characteristic vector.
@@ -368,7 +368,7 @@ a \in f^{-1}(0)\quad \Longrightarrow \quad a\cdot w^T &lt; T,
 where <M>a\cdot w^T</M> is the classical inner (scalar) product. <P/>
 For the partially defined Boolean function <C>Func</C> (presented as a string, where <C>x</C> presents the undefined values)
 the function <C>PDBooleanFunctionBySTE</C> returns a threshold element if <C>Func</C> can be realized by STE and
-empty list otherwise.
+an empty list otherwise.
 The realization of the function <C>PDBooleanFunctionBySTE</C> is based on the algorithm, proposed in <Cite Key="GecheRobotyshyn83"/>.
 <Example><![CDATA[
 gap> f:="1x001x0x";
@@ -410,7 +410,7 @@ For the threshold element <C>ThrEl</C> (which is an arbitrary threshold
 element for the first iteration), the positive integer <C>Step</C> (the value on which we change parameters
 while training the threshold element), the Boolean function <C>Func</C> and the positive integer <C>Max_Iter</C> -
 the maximal number of iterations, the function <C>ThresholdElementTraining</C> returns a threshold element, realizing <C>Func</C>
-(if such threshold element exists).
+(if such a threshold element exists).
 
 <Example><![CDATA[
 gap> f:=LogicFunction(2,2,[0,0,0,1]);
@@ -443,7 +443,7 @@ element for the first iteration), the positive integer <C>Step</C> (the value on
 while training the threshold element), the Boolean function <C>Func</C>,
 and the positive integer <C>Max_Iter</C> - the maximal number of iterations,
 the function <C>ThresholdElementTraining</C> returns a threshold element, realizing <C>Func</C>
-(if such threshold element exists) via batch training.
+(if such a threshold element exists) via batch training.
 
 <Example><![CDATA[
 gap> f:=LogicFunction(2,2,[0,0,0,1]);
@@ -482,7 +482,7 @@ If the given Boolean function <M>f</M> is a monotone disjunction, the <A>Winnow 
 is more efficient than the classical Perceptron training algorithm <Cite Key="Littlestone88"/>. <P/>
 
 For the Boolean function <C>Func</C>, which is a monotone disjunction, <C>WinnowAlgorithm</C> returns either a threshold element
-realizing <C>Func</C> or [] if <C>Func</C> is not trainable by <C>WinnowAlgorithm</C>. The positive ingetger <C>Step</C> which is not equal to 1 defines the value on which we change parameters
+realizing <C>Func</C> or [] if <C>Func</C> is not trainable by <C>WinnowAlgorithm</C>. The positive integer <C>Step</C> which is not equal to 1 defines the value on which we change parameters
 while running the algorithm and the positive integer <C>Max_Iter</C> defines the maximal number of iterations.
 
 <Example><![CDATA[
@@ -567,10 +567,10 @@ Sum of Products:[ 3 ]
 
 
 The function <C>STESynthesis</C> is based on the algorithm proposed in <Cite Key="Dertouzos65"/>.
-In each iteration we perturb an <M>n+1</M>-dimensional weight-threshold vector in such manner that
+In each iteration we perturb an <M>n+1</M>-dimensional weight-threshold vector in such a manner that
 the distance between the given vector and a desired weight-threshold vector, if such vector exists, is reduced.
 So if the Boolean function <C>Func</C> is STE-realizable, then this procedure will eventually yield an acceptable
-weight-threshold vector. Otherwise iteration process will eventually enter a limit cycle and the execution
+weight-threshold vector. Otherwise the iteration process will eventually enter a limit cycle and the execution
 of <C>STE_Synthesis</C> will be stopped. <P/>
 
 For the Boolean function <C>Func</C> the function <C>STESynthesis</C> returns a threshold element if

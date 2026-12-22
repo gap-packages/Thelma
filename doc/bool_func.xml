@@ -24,14 +24,14 @@ The vector
 where <M>f(i)</M> for each <M>i \in \{0,1,\ldots,2^n-1\}</M>
 is the value of <M>f(x_1,\ldots,x_n)</M> of the i-th row in the truth table, is called the <A>truth vector</A>.<P/>
 
-As a generalization of Boolean logic we can consider the <M>k</M>-valued logic, thus <M>f: \mathbb{Z}_k^n \to \mathbb{Z}_k</M>. Other way to
+As a generalization of Boolean logic we can consider the <M>k</M>-valued logic, thus <M>f: \mathbb{Z}_k^n \to \mathbb{Z}_k</M>. Another way to
 generalize the concept of Boolean functions is the introduction of discrete logic functions, defined in Chapter <Ref Sect="mvthr_el"/>.
 
 <ManSection>
 <Func Name="LogicFunction" Arg="NumVars, Dimension, Output"/>
 <Description>
 <!-- The names chosen for the arguments describe their meaning.-->
-For the positive integer <C>NumVars</C> - the number of variables, a positive integer <C>Dimension</C> - the number of possible logical values and a list non-negative
+For the positive integer <C>NumVars</C> - the number of variables, a positive integer <C>Dimension</C> - the number of possible logical values and a list of non-negative
 integers <C>Output</C> - the truth vector of the given <C>Dimension</C>-valued logic function of <C>NumVars</C> variables, the function <C>LogicFunction</C> returns an
 object, representing the corresponding logic function. <P/>
 Note that <C>Dimension</C> can be also a list of <C>NumVars</C> positive integer numbers if we deal with discrete logic functions.
@@ -150,7 +150,7 @@ false
 <!-- The names chosen for the arguments describe their meaning.-->
 If a Boolean function <M>f</M> is either positive or negative unate in each variable then it is said to be
 <A>unate</A> (note that some <M>x_{i}</M> may be positive unate and some negative unate to satisfy the definition of
-unate function). A Boolean function <M>f</M> is <A>binate</A> if it is not unate (i.e., is neither positive unate nor negative unate in at least one of its variables).<P/>
+a unate function). A Boolean function <M>f</M> is <A>binate</A> if it is not unate (i.e., is neither positive unate nor negative unate in at least one of its variables).<P/>
 
 All threshold functions are unate. However, the converse is not true, because there are certain unate
 functions, that can not be realized by STE <Cite Key="Avedillo1999"/>. <P/>
@@ -213,8 +213,8 @@ f^{n+1}(x_1,\ldots,x_n,x_{n+1})=f^{n}(x_1,\ldots,x_n) \quad \textrm{if} \quad x_
 f^{n+1}(x_1,\ldots,x_n,x_{n+1})=1-f^{n}(\overline x_1,\ldots,\overline x_n) \quad \textrm{if} \quad x_{n+1}=1,
 </Display>
 where <M>\overline x_i = x_i \oplus 1</M> is the negation of the <M>i</M>-th variable. <P/>
-Every threshold function is unate. However, in <Cite Key="Franco2006" /> was shown that the unatness in the
-self-dual space of <M>n+1</M> variables is much stronger condition.<P/>
+Every threshold function is unate. However, in <Cite Key="Franco2006" /> it was shown that the unateness in the
+self-dual space of <M>n+1</M> variables is a much stronger condition.<P/>
 For the Boolean function <C>Func</C> the function <C>SelfDualExtensionOfBooleanFunction</C>  returns
 the self-dual extension of <C>Func</C>.<P/>
 
@@ -266,9 +266,9 @@ f_b(x_1,\ldots,x_n)= 0 \quad \textrm{if} \quad x_i=0,\quad
 f_b(x_1,\ldots,x_n)=f(x_1,\ldots,x_{i-1},1,x_{i+1},\ldots,x_n) \quad \textrm{if} \quad x_i=1.
 </Display>
 
-If we are intended to use conjunction, we can apply the same equations with 1 for undetermined outputs instead of 0.<P/>
+If we intend to use conjunction, we can apply the same equations with 1 for undetermined outputs instead of 0.<P/>
 
-For the Boolean function <C>Func</C>, a positive integer <C>Var</C> (the number of variable), Boolean variable <C>Bool</C>
+For the Boolean function <C>Func</C>, a positive integer <C>Var</C> (the number of the variable), Boolean variable <C>Bool</C>
 (<C>true</C> for disjunction and <C>false</C> for conjunction) the function
 <C>SplitBooleanFunction</C>  returns a list with two entries: the resulting Boolean logic functions.
 
