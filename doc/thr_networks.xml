@@ -14,7 +14,7 @@
 <Chapter Label="thr_networks">
 <Heading>Networks of Threshold Elements</Heading>
 
-Not all Boolean functions can be realized by a single threshold element. However, all of them can be realized by a multi-layered network of threshold elements, with a number of threshold elements on a first layer and conjunction or a disjunction on the second layer. In this chapter we will decribe some functions regarding such networks.
+Not all Boolean functions can be realized by a single threshold element. However, all of them can be realized by a multi-layered network of threshold elements, with a number of threshold elements on a first layer and a conjunction or a disjunction on the second layer. In this chapter we will describe some functions regarding such networks.
 
 <Section Label="thr_net_basic">
 <Heading>Basic Operations</Heading>
@@ -27,7 +27,7 @@ In this section we describe some operations, similar to the ones described in Se
 <!-- The names chosen for the arguments describe their meaning.-->
 For the list of threshold elements <C>InnerLayer</C>  and the Boolean variable <C>OuterLayer</C>, which
 can be either <C>true</C> (for disjunction), <C>false</C> (for conjunction), or <C>fail</C> (if there is only
-one layer) the function <C>NeuralNetwork</C> returns a neural network built from this inputs.
+one layer) the function <C>NeuralNetwork</C> returns a neural network built from these inputs.
 
 
 <Example><![CDATA[

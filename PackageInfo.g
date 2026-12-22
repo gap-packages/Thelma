@@ -69,7 +69,7 @@ PackageInfoURL :=
   Concatenation( ~.PackageWWWHome, "/PackageInfo.g" ),
 
 AbstractHTML :=
-   "The <span class=\"pkgname\">Thelma</span> package is package with algorithms to deal with threshold elements.",
+   "The <span class=\"pkgname\">Thelma</span> package is a package with algorithms to deal with threshold elements.",
 
 
 PackageDoc := rec(

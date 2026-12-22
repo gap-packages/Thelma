@@ -41,13 +41,13 @@ w(\overline{g}) = \sum_{i=1}^n w_i x_i + T \in F.
 A <A>neural element</A> with structure vector <M>(w_1, \ldots, w_n; T) \in F^{n+1} </M> is a logic device that realizes the function
 <M>FSign (w(\overline{g})) </M> for all <M> \overline{g} \in G_n </M>.<P/>
 
-Discrete function <M>f</M> which is relizable by a single neural element over the field <M>F</M> is called <A>neurofunction</A>.
+A discrete function <M>f</M> which is realizable by a single neural element over the field <M>F</M> is called a <A>neurofunction</A>.
 <ManSection>
 <Func Name="MVThresholdElement" Arg="Structure, Dimensions, Field"/>
 <Description>
 <!-- The names chosen for the arguments describe their meaning.-->
 For the two-element list <C>Structure</C>, in which the first element is a vector over the field <C>Field</C>,
-and the second element is an element of the <C>Field</C>, a list of positive integers <C>Dimensions</C> (or an integerm if all the dimensions are equal)
+and the second element is an element of the <C>Field</C>, a list of positive integers <C>Dimensions</C> (or an integer if all the dimensions are equal)
 and a Galois field <C>Field</C> the function <C>MVThresholdElement</C> returns a multi-valued threshold element with the
 number of inputs equal to the length of the first element of <C>Structure</C> list.
 
@@ -88,7 +88,7 @@ Multi-Valued Threshold Element realizes the function f :
 [ 4, 4 ]  ||  1
 ]]></Example>
 
-The function <C>Display</C> outputs the stucture of the given threshold element <C>mvte</C> and the truth table in given alphabet.
+The function <C>Display</C> outputs the structure of the given threshold element <C>mvte</C> and the truth table in the given alphabet.
 In the previous example <C>mvte</C> realizes a three-valued function in <M>\{ 1, 3, 9 \}</M> alphabet over GF(13).
 </Description> </ManSection>
 
